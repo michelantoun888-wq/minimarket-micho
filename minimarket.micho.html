@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>Mini Market Micho</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f4f4f4;
+}
+
+.header {
+    background: #1e272e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 28px;
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+    padding: 20px;
+}
+
+.section {
+    background: white;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #ccc;
+    overflow: hidden;
+}
+
+.section h2 {
+    background: #f39c12;
+    color: white;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.items {
+    padding: 10px;
+}
+
+.item {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+    font-size: 17px;
+}
+
+.item:last-child {
+    border-bottom: none;
+}
+
+.price {
+    color: green;
+    font-weight: bold;
+}
+</style>
+
+</head>
+<body>
+
+<div class="header">Mini Market Micho</div>
+
+<div class="container">
+
+<!-- مشروبات -->
+<div class="section">
+<h2 onclick="toggle(this)">🥤 مشروبات</h2>
+<div class="items">
+<div class="item"><span>بيبسي</span><span class="price">50,000</span></div>
+<div class="item"><span>ميراندا</span><span class="price">50,000</span></div>
+<div class="item"><span>مستر جوسي</span><span class="price">20,000</span></div>
+<div class="item"><span>اكسترا أناناس</span><span class="price">40,000</span></div>
+</div>
+</div>
+
+<!-- حلويات -->
+<div class="section">
+<h2 onclick="toggle(this)">🍫 حلويات</h2>
+<div class="items">
+<div class="item"><span>كاتشي</span><span class="price">30,000</span></div>
+<div class="item"><span>سنكرز</span><span class="price">60,000</span></div>
+<div class="item"><span>البني</span><span class="price">40,000</span></div>
+<div class="item"><span>هالي</span><span class="price">40,000</span></div>
+<div class="item"><span>بوبلي</span><span class="price">45,000</span></div>
+<div class="item"><span>ريماس</span><span class="price">40,000</span></div>
+<div class="item"><span>ريزو</span><span class="price">20,000</span></div>
+<div class="item"><span>تسيبرز</span><span class="price">15,000</span></div>
+<div class="item"><span>سينس</span><span class="price">30,000</span></div>
+<div class="item"><span>سندوتش</span><span class="price">30,000</span></div>
+<div class="item"><span>تريندت</span><span class="price">30,000</span></div>
+<div class="item"><span>دولسي فستق</span><span class="price">30,000</span></div>
+<div class="item"><span>ماستر جبنة</span><span class="price">50,000</span></div>
+<div class="item"><span>ماستر باربكيو</span><span class="price">90,000</span></div>
+<div class="item"><span>فانتازيا خل</span><span class="price">50,000</span></div>
+<div class="item"><span>فرو فرو</span><span class="price">15,000</span></div>
+</div>
+</div>
+
+<!-- معلبات -->
+<div class="section">
+<h2 onclick="toggle(this)">🥫 معلبات وغيرها</h2>
+<div class="items">
+<div class="item"><span>رز</span><span class="price">190,000</span></div>
+<div class="item"><span>برغل</span><span class="price">100,000</span></div>
+<div class="item"><span>بيكون 16</span><span class="price">260,000</span></div>
+<div class="item"><span>قهوة بون</span><span class="price">560,000</span></div>
+<div class="item"><span>سكر</span><span class="price">70,000</span></div>
+<div class="item"><span>ملح</span><span class="price">20,000</span></div>
+<div class="item"><span>كاتشب</span><span class="price">150,000</span></div>
+<div class="item"><span>مايونيز</span><span class="price">80,000</span></div>
+<div class="item"><span>معكرونة</span><span class="price">50,000</span></div>
+<div class="item"><span>فطر مش حبة كاملة</span><span class="price">70,000</span></div>
+<div class="item"><span>فطر حبة كاملة</span><span class="price">115,000</span></div>
+<div class="item"><span>حمص</span><span class="price">60,000</span></div>
+<div class="item"><span>اندومي</span><span class="price">30,000</span></div>
+<div class="item"><span>كابتشينو</span><span class="price">30,000</span></div>
+<div class="item"><span>نسكافيه</span><span class="price">30,000</span></div>
+</div>
+</div>
+
+</div>
+
+<script>
+function toggle(title) {
+    let items = title.nextElementSibling;
+    if (items.style.display === "none") {
+        items.style.display = "block";
+    } else {
+        items.style.display = "none";
+    }
+}
+</script>
+
+</body>
+</html>
